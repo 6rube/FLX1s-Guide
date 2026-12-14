@@ -7,6 +7,9 @@ If you have any app you want to be fixed please write an issue here https://gith
 ### Contribute Doc
 [How to Contribute](/how_wo_contribute.md)
 
+## Package Repository
+1. [FuriHub](https://github.com/FuriHub/repo)
+
 ## Guides
 
 1. [Quickguide running Android apps](/Guides/android.md)
