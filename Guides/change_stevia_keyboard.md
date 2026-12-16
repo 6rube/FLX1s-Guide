@@ -7,8 +7,7 @@ Create your own keyboard using **English (US) as a base**, without changing your
 ```bash
 mkdir -p ~/stevia-custom
 
-curl -fL https://sources.debian.org/data/main/p/phosh-osk-stevia/0.58.0-1/src/layouts/us.json \
-  -o ~/stevia-custom/us+intl.json
+curl -fL https://sources.debian.org/data/main/p/phosh-osk-stevia/0.59.0-1/src/layouts/us.json
 ```
 
 `us+intl.json` is your custom file. English is only the starting template.
